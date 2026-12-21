@@ -3,8 +3,8 @@
 
   const RELEASE = {
     version: '1.6.0',
-    portable: {"file":"Aura-1.6.0-portable.exe","size":103936025,"sha":"659506798f1ba17e00389692c1641e4fe42f2ca1239eb103db71a3e6cc0b3672","url":""},
-    setup: {"file":"Aura-1.6.0-Setup.exe","size":114347982,"sha":"1b0bef0c51e5ceb1e6ac1ba97bff63afdd955f2d41e2c5010fdb115835ac579d","url":""},
+    portable: {"file":"Aura-1.6.0-portable.exe","size":103879437,"sha":"6f3b2ff2d68032f9cbb4ac76140e5a30f4e2192cda44d0d0e79d3f626ab8f031","url":"https://github.com/v3exx1in/Aura/releases/download/Aura/Aura-1.6.0-portable.exe"},
+    setup: {"file":"Aura-1.6.0-Setup.exe","size":114265277,"sha":"063c5d1b99418bf178ae02103e892815c60360a1f40bd1fd50204ae9c5039f8e","url":"https://github.com/v3exx1in/Aura/releases/download/Aura/Aura-1.6.0-Setup.exe"},
   };
 
   const FEATURES = [
