@@ -1,0 +1,37 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="na-bg" x1="40" y1="20" x2="476" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#26205A"/>
+      <stop offset="0.5" stop-color="#100E26"/>
+      <stop offset="1" stop-color="#06060E"/>
+    </linearGradient>
+    <linearGradient id="na-a" x1="118" y1="116" x2="398" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6FF6E"/>
+      <stop offset="0.46" stop-color="#5CFFD8"/>
+      <stop offset="1" stop-color="#9C8CFF"/>
+    </linearGradient>
+    <radialGradient id="na-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(252)">
+      <stop stop-color="#C8FF3D" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#6D5CFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#6D5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="na-orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(388 118) rotate(90) scale(176)">
+      <stop stop-color="#5CFFD8" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#5CFFD8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="na-soft" x="40" y="40" width="432" height="432" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="126" fill="url(#na-bg)"/>
+  <rect x="8.75" y="8.75" width="494.5" height="494.5" rx="125.25" fill="url(#na-glow)"/>
+  <circle cx="388" cy="118" r="176" fill="url(#na-orb)"/>
+  <rect x="8.75" y="8.75" width="494.5" height="494.5" rx="125.25" stroke="white" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="256" cy="256" r="194" stroke="white" stroke-opacity="0.10" stroke-width="3" stroke-dasharray="4 16" stroke-linecap="round"/>
+  <path d="M256 108L404 398H338L312 344H200L174 398H108L256 108ZM256 214L290 300H222L256 214Z" fill="url(#na-a)" fill-rule="evenodd" filter="url(#na-soft)" opacity="0.72"/>
+  <path d="M256 108L404 398H338L312 344H200L174 398H108L256 108ZM256 214L290 300H222L256 214Z" fill="url(#na-a)" fill-rule="evenodd"/>
+  <path d="M200 344H312L322 364H190L200 344Z" fill="#ffffff" fill-opacity="0.2"/>
+  <path d="M382 106C385.5 131 396 141.5 421 145C396 148.5 385.5 159 382 184C378.5 159 368 148.5 343 145C368 141.5 378.5 131 382 106Z" fill="#EFFFF2"/>
+  <circle cx="114" cy="126" r="22" fill="#C8FF3D" fill-opacity="0.24"/>
+  <circle cx="114" cy="126" r="11" fill="#C8FF3D"/>
+</svg>
