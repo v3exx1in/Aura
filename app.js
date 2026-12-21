@@ -166,6 +166,19 @@
     }
   }
 
+  function releaseUrl(info) {
+    if (info.url) return info.url;
+    const host = location.hostname;
+    if (host.endsWith('.github.io')) {
+      const owner = host.slice(0, -'.github.io'.length);
+      const repo = location.pathname.split('/').filter(Boolean)[0] || `${owner}.github.io`;
+      return `https://github.com/${owner}/${repo}/releases/download/v${RELEASE.version}/${info.file}`;
+    }
+    // Plain-http hosting is the local preview / LAN server, which streams the exes from dist/.
+    if (location.protocol === 'http:') return `downloads/${info.file}`;
+    return '';
+  }
+
   function renderDownloads() {
     const rows = [['portable', RELEASE.portable], ['setup', RELEASE.setup]];
     for (const [key, info] of rows) {
@@ -177,8 +190,9 @@
       }
       const card = document.querySelector(`[data-dl="${key}"]`);
       if (!card) continue;
-      if (info.url) {
-        card.href = info.url;
+      const url = releaseUrl(info);
+      if (url) {
+        card.href = url;
         card.removeAttribute('role');
       } else {
         card.href = '#';
@@ -362,7 +376,7 @@
     document.querySelectorAll('[data-dl]').forEach((card) => {
       card.addEventListener('click', (e) => {
         const info = RELEASE[card.dataset.dl];
-        if (info && info.url) return;
+        if (info && releaseUrl(info)) return;
         e.preventDefault();
         const box = document.querySelector(`[data-dl-progress="${card.dataset.dl}"]`);
         const status = box && box.querySelector('.dl-status');
