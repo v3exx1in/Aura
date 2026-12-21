@@ -1,0 +1,2 @@
+659506798f1ba17e00389692c1641e4fe42f2ca1239eb103db71a3e6cc0b3672  Aura-1.6.0-portable.exe
+1b0bef0c51e5ceb1e6ac1ba97bff63afdd955f2d41e2c5010fdb115835ac579d  Aura-1.6.0-Setup.exe

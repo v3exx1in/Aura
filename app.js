@@ -3,8 +3,8 @@
 
   const RELEASE = {
     version: '1.6.0',
-    portable: {"file":"Aura-1.6.0-portable.exe","size":111738504,"sha":"f46746c8a9dac5be48a2ad3c1babaf713622beb17d7e6434e67616361dff06fa"},
-    setup: {"file":"Aura-1.6.0-Setup.exe","size":122851267,"sha":"e2389598bdcd700ce6a0a9824f093e0839601a53b9079533c20a05596e637710"},
+    portable: {"file":"Aura-1.6.0-portable.exe","size":103936025,"sha":"659506798f1ba17e00389692c1641e4fe42f2ca1239eb103db71a3e6cc0b3672","url":""},
+    setup: {"file":"Aura-1.6.0-Setup.exe","size":114347982,"sha":"1b0bef0c51e5ceb1e6ac1ba97bff63afdd955f2d41e2c5010fdb115835ac579d","url":""},
   };
 
   const FEATURES = [
@@ -79,26 +79,14 @@
       dlPortableDesc: 'Один exe без установки: распакуй в любую папку и запускай. Идеально, чтобы попробовать.',
       dlInstallerDesc: 'Установит Aura в систему, добавит ярлыки на рабочий стол и в меню «Пуск», с деинсталлятором.',
       dlGo: 'Скачать',
-      dlFine: 'Сборка без цифровой подписи, поэтому SmartScreen может спросить подтверждение: «Подробнее» → «Всё равно запустить». Контрольные суммы — в <a href="downloads/SHA256SUMS.txt" download>SHA256SUMS.txt</a>.',
+      dlFine: 'Сборка без цифровой подписи, поэтому SmartScreen может спросить подтверждение: «Подробнее» → «Всё равно запустить». Файлы лежат в GitHub Releases — сайт скачивает их прямо оттуда. Контрольные суммы — в <a href="downloads/SHA256SUMS.txt" download>SHA256SUMS.txt</a>.',
+      dlNoUrl: 'Ссылка на скачивание ещё не настроена: запусти node scripts/site-release.mjs --repo ВЛАДЕЛЕЦ/РЕПО',
       scroll: 'Прокрути вниз',
-      localTime: 'Местное время',
-      petName: 'Аура',
-      petDesc: 'Крошечное существо, которое живёт в твоём браузере. Очень важное.',
-      boop: 'Бупнуть Ауру',
       featTitle: 'Что умеет Aura',
       howTitle: 'Как начать за минуту',
-      steps: '<li><span class="step-n">1</span><span>Скачай <b>portable</b> или <b>Setup</b> в блоке выше — файлы лежат прямо на этом сайте.</span></li><li><span class="step-n">2</span><span>Запусти exe. Если SmartScreen предупредит о неизвестном издателе, нажми «Подробнее» → «Всё равно запустить».</span></li><li><span class="step-n">3</span><span>Нажми «Сделать браузером по умолчанию» на стартовой вкладке Aura — и пользуйся. Обновления встроены: кнопка «Обновить» сама скачает новую версию.</span></li>',
+      steps: '<li><span class="step-n">1</span><span>Скачай <b>portable</b> или <b>Setup</b> в блоке выше — файлы лежат в GitHub Releases.</span></li><li><span class="step-n">2</span><span>Запусти exe. Если SmartScreen предупредит о неизвестном издателе, нажми «Подробнее» → «Всё равно запустить».</span></li><li><span class="step-n">3</span><span>Нажми «Сделать браузером по умолчанию» на стартовой вкладке Aura — и пользуйся. Обновления встроены: кнопка «Обновить» сама скачает новую версию.</span></li>',
       toTop: 'наверх ↑',
       sizeUnit: 'МБ',
-      pet: [
-        'Аура на связи. Готова к разгону.',
-        'Буп! Это было приятно.',
-        'Ещё буп — и я выдам тебе новую тему.',
-        'Снег включён. Настроение — максимум.',
-        'Твои вкладки под надёжной защитой.',
-        'Чувствую прилив ауры.',
-        'Ctrl + колесо? Уже умею.',
-      ],
     },
     en: {
       title: 'Aura — the aura-maxxing browser for Windows',
@@ -118,26 +106,14 @@
       dlPortableDesc: 'A single exe with no installation: unpack it anywhere and run. Perfect for a quick spin.',
       dlInstallerDesc: 'Installs Aura for your user, adds desktop and Start menu shortcuts, and ships an uninstaller.',
       dlGo: 'Download',
-      dlFine: 'The build is not code-signed, so SmartScreen may ask for confirmation: "More info" → "Run anyway". Checksums live in <a href="downloads/SHA256SUMS.txt" download>SHA256SUMS.txt</a>.',
+      dlFine: 'The build is not code-signed, so SmartScreen may ask for confirmation: "More info" → "Run anyway". The files live in GitHub Releases and the site downloads them straight from there. Checksums live in <a href="downloads/SHA256SUMS.txt" download>SHA256SUMS.txt</a>.',
+      dlNoUrl: 'The download link is not configured yet: run node scripts/site-release.mjs --repo OWNER/REPO',
       scroll: 'Scroll down',
-      localTime: 'Local time',
-      petName: 'Aura',
-      petDesc: 'A tiny digital creature that lives inside your browser. Extremely important.',
-      boop: 'Boop Aura',
       featTitle: 'What Aura can do',
       howTitle: 'Up and running in a minute',
-      steps: '<li><span class="step-n">1</span><span>Grab <b>portable</b> or <b>Setup</b> in the block above — the files are hosted right on this site.</span></li><li><span class="step-n">2</span><span>Run the exe. If SmartScreen warns about an unknown publisher, click "More info" → "Run anyway".</span></li><li><span class="step-n">3</span><span>Hit "Make default browser" on the Aura new tab and you are set. Updates are built in: the Update button fetches new versions itself.</span></li>',
+      steps: '<li><span class="step-n">1</span><span>Grab <b>portable</b> or <b>Setup</b> in the block above — the files are hosted on GitHub Releases.</span></li><li><span class="step-n">2</span><span>Run the exe. If SmartScreen warns about an unknown publisher, click "More info" → "Run anyway".</span></li><li><span class="step-n">3</span><span>Hit "Make default browser" on the Aura new tab and you are set. Updates are built in: the Update button fetches new versions itself.</span></li>',
       toTop: 'back to top ↑',
       sizeUnit: 'MB',
-      pet: [
-        'Aura online. Ready to max out.',
-        'Boop! That felt nice.',
-        "One more boop and I'll unlock a new theme.",
-        'Snow is on. Mood: maximum.',
-        'Guarding your tabs. All safe and sound.',
-        'Feeling the aura surge.',
-        'Ctrl + wheel? Already learned it.',
-      ],
     },
   };
 
@@ -155,7 +131,6 @@
   }
   let theme = store.get('aura-site-theme', 'dark');
   if (theme !== 'dark' && theme !== 'light') theme = 'dark';
-  let boops = Math.max(0, parseInt(store.get('aura-site-boops', '0'), 10) || 0);
 
   const fmtSize = (bytes) => {
     const mb = bytes / 1048576;
@@ -195,32 +170,19 @@
     const rows = [['portable', RELEASE.portable], ['setup', RELEASE.setup]];
     for (const [key, info] of rows) {
       const el = document.querySelector(`[data-dl-meta="${key}"]`);
-      if (!el) continue;
-      const shortSha = info.sha ? `sha256 ${info.sha.slice(0, 8)}…` : 'sha256';
-      el.textContent = `${fmtSize(info.size)} · ${shortSha}`;
-      if (info.sha) el.title = `${info.file}\n${info.size} bytes\nsha256 ${info.sha}`;
-    }
-  }
-
-  function renderPet() {
-    const dict = I18N[lang];
-    const list = dict.pet;
-    const msg = list[boops % list.length];
-    const bubble = $('#petBubble');
-    if (bubble) {
-      bubble.textContent = `«${msg}»`;
-      bubble.classList.remove('swap');
-      void bubble.offsetWidth;
-      bubble.classList.add('swap');
-    }
-    const name = $('#petName');
-    if (name) name.textContent = dict.petName;
-    const lvl = $('#petLvl');
-    if (lvl) lvl.textContent = `LVL ${1 + Math.floor(boops / 5)}`;
-    const count = $('#boopCount');
-    if (count) {
-      count.hidden = boops === 0;
-      count.textContent = String(boops);
+      if (el) {
+        const shortSha = info.sha ? `sha256 ${info.sha.slice(0, 8)}…` : 'sha256';
+        el.textContent = `${fmtSize(info.size)} · ${shortSha}`;
+        if (info.sha) el.title = `${info.file}\n${info.size} bytes\nsha256 ${info.sha}`;
+      }
+      const card = document.querySelector(`[data-dl="${key}"]`);
+      if (!card) continue;
+      if (info.url) {
+        card.href = info.url;
+        card.removeAttribute('role');
+      } else {
+        card.href = '#';
+      }
     }
   }
 
@@ -245,7 +207,6 @@
     if (themeLabel) themeLabel.textContent = theme === 'dark' ? dict.themeLight : dict.themeDark;
     renderFeatures();
     renderDownloads();
-    renderPet();
   }
 
   function applyTheme(next, persist = true) {
@@ -395,20 +356,79 @@
     return { setColors };
   })();
 
-  /* ---------- clock ---------- */
+  /* ---------- downloads: link to the GitHub Release assets ---------- */
 
-  function tickClock() {
-    const now = new Date();
-    const pad = (n) => String(n).padStart(2, '0');
-    const clock = $('#clock');
-    if (clock) clock.textContent = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
-    const off = $('#utcOffset');
-    if (off) {
-      const mins = -now.getTimezoneOffset();
-      const sign = mins >= 0 ? '+' : '-';
-      const abs = Math.abs(mins);
-      off.textContent = `UTC${sign}${pad(Math.floor(abs / 60))}:${pad(abs % 60)}`;
+  function initDownloads() {
+    document.querySelectorAll('[data-dl]').forEach((card) => {
+      card.addEventListener('click', (e) => {
+        const info = RELEASE[card.dataset.dl];
+        if (info && info.url) return;
+        e.preventDefault();
+        const box = document.querySelector(`[data-dl-progress="${card.dataset.dl}"]`);
+        const status = box && box.querySelector('.dl-status');
+        if (box) box.hidden = false;
+        if (status) status.textContent = I18N[lang].dlNoUrl;
+        card.classList.add('dl-error');
+      });
+    });
+  }
+
+  /* ---------- aura cursor ---------- */
+
+  function initCursor() {
+    const el = $('#cursor');
+    if (!el) return;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ring = el.querySelector('.cursor-ring');
+    const dot = el.querySelector('.cursor-dot');
+    const linkSel = 'a, button';
+    let x = -100, y = -100, rx = -100, ry = -100;
+    let raf = 0;
+    let seen = false;
+    const place = (node, px, py) => { node.style.transform = `translate3d(${px}px, ${py}px, 0)`; };
+    function frame() {
+      rx += (x - rx) * 0.2;
+      ry += (y - ry) * 0.2;
+      place(dot, x, y);
+      place(ring, rx, ry);
+      raf = requestAnimationFrame(frame);
     }
+    function pulse(px, py) {
+      const p = document.createElement('span');
+      p.className = 'cursor-pulse';
+      p.style.left = `${px}px`;
+      p.style.top = `${py}px`;
+      p.addEventListener('animationend', () => p.remove());
+      el.appendChild(p);
+    }
+    const isLink = (target) => !!(target && target.closest && target.closest(linkSel));
+    root.classList.add('has-cursor');
+    window.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      x = e.clientX;
+      y = e.clientY;
+      if (!seen) {
+        seen = true;
+        rx = x;
+        ry = y;
+        el.classList.add('on');
+      }
+      el.classList.toggle('is-link', isLink(e.target));
+      if (!raf) raf = requestAnimationFrame(frame);
+    }, { passive: true });
+    window.addEventListener('pointerover', (e) => {
+      if (e.pointerType === 'mouse' || e.pointerType === undefined) el.classList.toggle('is-link', isLink(e.target));
+    }, { passive: true });
+    window.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      el.classList.add('is-down');
+      pulse(e.clientX, e.clientY);
+    });
+    window.addEventListener('pointerup', () => el.classList.remove('is-down'));
+    window.addEventListener('blur', () => el.classList.remove('is-down'));
+    document.addEventListener('mouseleave', () => el.classList.remove('on'));
+    document.addEventListener('mouseenter', () => { if (seen) el.classList.add('on'); });
   }
 
   /* ---------- reveal on scroll ---------- */
@@ -432,20 +452,6 @@
     });
   }
 
-  /* ---------- pet boops ---------- */
-
-  function boop() {
-    boops += 1;
-    store.set('aura-site-boops', String(boops));
-    const tile = $('#petTile');
-    if (tile) {
-      tile.classList.remove('boop');
-      void tile.offsetWidth;
-      tile.classList.add('boop');
-    }
-    renderPet();
-  }
-
   /* ---------- wire up ---------- */
 
   root.dataset.theme = theme;
@@ -461,12 +467,8 @@
     store.set('aura-site-lang', next);
     applyLang(next);
   });
-  const boopBtn = $('#boopBtn');
-  if (boopBtn) boopBtn.addEventListener('click', boop);
-  const petTile = $('#petTile');
-  if (petTile) petTile.addEventListener('click', boop);
 
-  tickClock();
-  setInterval(tickClock, 500);
+  initCursor();
+  initDownloads();
   initReveal();
 })();
