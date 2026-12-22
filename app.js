@@ -114,13 +114,13 @@
   ];
   const EN = {
     get: 'Download', h1: 'The browser that follows the sun', lead: 'The sky on your new tab changes with the day outside. Everything else in Solis is yours to shape.',
-    dlWin: 'Download for Windows', watch: 'Watch the film', free: 'Free, for Windows 10 and 11', drag: 'Move the sun',
+    dlWin: 'Download for Windows', free: 'Free, for Windows 10 and 11', drag: 'Move the sun',
     scH: 'Eight scenes, all yours to rework', scP: 'A scene changes everything at once: theme, wallpaper, effect and clock font. Then keep going: 10 themes, your own colors, roundness, density, tabs on top or on the side, custom CSS. Share the result as a single code.',
     rdH: 'F9 clears the clutter', rdP: 'Reader view keeps the text and pictures and hides banners, menus and side columns. Drag the edge to compare.',
     spH: 'Two pages in one window', spP: '<kbd>Ctrl</kbd> <kbd>\\</kbd> puts tabs side by side. Drag the divider, and the address bar belongs to the half you clicked.',
     shH: 'trackers stopped on a single page', shP: 'This is our own test page with twelve well-known trackers. Shield let none of them through. It works from a list of domains, so it will not remove ads inside YouTube. Sites ask separately for camera, microphone and location.',
     ntH: 'Sites stop glaring at night', ntP: 'Dark pages dim white sites even when the site has no dark mode of its own. Colors may be off on some sites, and then it is easy to switch off.',
-    moH: 'And more, every day', fiH: 'One day in 22 seconds', fiP: 'The sky in the film is drawn by the same code as in the browser, and the windows are the real Solis.',
+    moH: 'And more, every day',
     dlH: 'New day, new browser', setT: 'Installer', setP: 'Shortcuts and a normal Windows uninstall. Right for almost everyone.', porT: 'Portable', porP: 'One file, nothing to install. Handy for a quick try.',
     soon: 'The 2.0.0 files are still being uploaded. For now the buttons lead to the releases page.',
     tip1: '<b>Windows shows a warning?</b> The build has no digital signature. Choose “More info”, then “Run anyway”.',
