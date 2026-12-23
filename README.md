@@ -2,7 +2,7 @@
 
 Браузер для Windows, который живёт по солнцу: небо на новой вкладке меняется вместе с днём. Раньше назывался Aura.
 
-**[Скачать](https://github.com/v3exx1in/Solis/releases/latest)** · **[Сайт](https://v3exx1in.github.io/Solis/)**
+**[Скачать](https://github.com/v3exx1in/Solis/releases/latest)** · **[Сайт](https://solisbrowser.github.io/)**
 
 ![Новая вкладка Solis на рассвете](assets/shots/dawn.jpg)
 
